@@ -11,7 +11,11 @@ with the Web Audio API, so there are no samples to download.
 
 It is a single HTML file with no build step and no dependencies.
 
-## Run it
+## Play it online
+
+**[atoms-circle.spinspindino.com](https://atoms-circle.spinspindino.com)**
+
+## Run it locally
 
 1. Download `index.html`.
 2. Open it in a modern browser (Chrome, Safari, Firefox or Edge).
